@@ -42,3 +42,4 @@ cd nailong-museum
 ## 开源协议
 
 MIT License
+"# fridrich-of-ntu" 
